@@ -1,0 +1,24 @@
+Write a prompt asking Claude to create a file named hello.js. The file should log a message (e.g., Hello, world!) to the console. After Claude creates the file, take a look at what Claude created by selecting “Open file navigation” and locating the file.
+
+Then prompt Claude to run the file.
+
+You should see Hello, world! in the output.
+
+-------------------------------------
+Sol :
+
+Step-1 : Prompt Claude to Create hello.js
+
+Create hello.js to log "Hello, world!" to the console.
+
+Step-2 : Approve and Inspect the File
+
+• Approve: When Claude asks for permission to create hello.js, select Yes (or press Enter / y).
+• Open file navigation: Click Open file navigation in your workspace UI and locate hello.js in the file tree.
+• Verify contents: Click hello.js to confirm it contains console.log("Hello, world!"); 
+
+Step-3 : 
+
+Prompt Claude to Run hello.js
+
+Run hello.js
