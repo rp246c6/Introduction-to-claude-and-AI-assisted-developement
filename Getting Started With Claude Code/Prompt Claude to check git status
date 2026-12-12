@@ -1,0 +1,20 @@
+Prompt Claude to check the Git status of the workspace. If the workspace is not already a Git repository, 
+prompt Claude to initialize one. Then prompt Claude to stage the current files and create a first commit with a descriptive message.
+
+When it finishes, confirm that the commit was created.
+
+------------------------------------------------------
+Sol
+
+Step-1 : check status and initialise if needed
+
+Check git status. If this isn't a git repo yet, run git init.
+
+
+Step-2 : Stage and create local git commit
+
+Stage all files and create an initial local commit with a descriptive message based on the project files. Do not push.
+
+Step-3 : confirm commit
+
+Run git status and git log -1 to confirm the commit succeeded.
