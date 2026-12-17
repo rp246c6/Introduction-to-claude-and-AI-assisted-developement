@@ -1,0 +1,10 @@
+use the interview technique to create spec.md
+--------------------------------------
+
+Interview me about a small Node.js utility named <.js file name>
+
+The utility should include:
+- a function that counts characters
+- a function that counts words
+
+Ask me a few questions first. After I answer, create a checklist-style spec.md file.
